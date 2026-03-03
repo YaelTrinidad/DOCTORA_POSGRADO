@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \":*)",
+      "Bash(py --version)",
+      "Bash(python3.11 --version)",
+      "Bash(where python3)",
+      "Bash(where py)",
+      "Bash(py -3 --version)",
+      "Bash(python3 -c \"print\\(''ok''\\)\")",
+      "Bash(# Try to find any real Python executable find /c/Users/merin -name \"\"python*.exe\"\")",
+      "Bash(npm init -y)",
+      "Bash(npm install mammoth)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}
